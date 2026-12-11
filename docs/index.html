@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>منصة تحليل بيانات الحج والعمرة — تقرير تجريبي</title>
+<style>
+:root{--bg:#0b1220;--card:#141d2f;--line:#243049;--txt:#e8eefc;--mut:#93a3c0;--acc:#3ecf8e;--acc2:#5aa9ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:"Segoe UI",Tahoma,system-ui,sans-serif;line-height:1.6}
+.wrap{max-width:980px;margin:0 auto;padding:28px 18px 64px}
+header{border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:24px}
+h1{font-size:clamp(1.4rem,4vw,2rem);margin:0 0 6px}
+.sub{color:var(--mut);font-size:.95rem}
+.tag{display:inline-block;background:rgba(62,207,142,.12);color:var(--acc);border:1px solid rgba(62,207,142,.35);
+border-radius:999px;padding:3px 12px;font-size:.78rem;margin-top:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:22px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.kpi .n{font-size:1.6rem;font-weight:700;color:var(--acc)}
+.kpi .l{color:var(--mut);font-size:.85rem}
+h2{font-size:1.05rem;margin:28px 0 12px;color:var(--acc2)}
+.bar-row{display:grid;grid-template-columns:88px 1fr 64px;gap:10px;align-items:center;margin:7px 0;font-size:.9rem}
+.bar-track{background:#1b2540;border-radius:6px;height:12px;overflow:hidden;display:block}
+.bar-fill{display:block;height:100%;background:linear-gradient(90deg,var(--acc),var(--acc2))}
+.bar-value{color:var(--mut);text-align:left;font-variant-numeric:tabular-nums}
+.spark-wrap{display:flex;gap:3px;align-items:flex-end;height:110px;background:var(--card);
+border:1px solid var(--line);border-radius:14px;padding:12px}
+.spark{flex:1;height:100%;display:flex;align-items:flex-end}
+.spark span{display:block;width:100%;background:linear-gradient(180deg,var(--acc2),var(--acc));border-radius:3px 3px 0 0;min-height:2px}
+footer{margin-top:36px;padding-top:16px;border-top:1px solid var(--line);color:var(--mut);font-size:.82rem}
+code{background:#0f1729;padding:2px 6px;border-radius:5px;font-size:.85em}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>منصة تحليل بيانات الحج والعمرة</h1>
+  <div class="sub">Hajj &amp; Umrah Analytics Platform — تقرير تحليلي مُولّد من المكتبة نفسها</div>
+  <div class="tag">تم التوليد 2026-12-11 19:08</div>
+</header>
+
+<div class="grid">
+  <div class="card kpi"><div class="n">20,000</div><div class="l">إجمالي السجلات</div></div>
+  <div class="card kpi"><div class="n">10,041</div><div class="l">حج</div></div>
+  <div class="card kpi"><div class="n">9,959</div><div class="l">عمرة</div></div>
+  <div class="card kpi"><div class="n">48.9</div><div class="l">متوسط العمر</div></div>
+  <div class="card kpi"><div class="n">49.7%</div><div class="l">ذكور</div></div>
+  <div class="card kpi"><div class="n">50.3%</div><div class="l">إناث</div></div>
+</div>
+
+<h2>التوزيع حسب الجنسية</h2>
+<div class="bar-row"><span class="bar-label">بنجلاديشي</span><span class="bar-track"><span class="bar-fill" style="width:12.8%"></span></span><span class="bar-value">2,553</span></div>
+<div class="bar-row"><span class="bar-label">هندي</span><span class="bar-track"><span class="bar-fill" style="width:12.7%"></span></span><span class="bar-value">2,533</span></div>
+<div class="bar-row"><span class="bar-label">سعودي</span><span class="bar-track"><span class="bar-fill" style="width:12.6%"></span></span><span class="bar-value">2,515</span></div>
+<div class="bar-row"><span class="bar-label">أخرى</span><span class="bar-track"><span class="bar-fill" style="width:12.5%"></span></span><span class="bar-value">2,501</span></div>
+<div class="bar-row"><span class="bar-label">تركي</span><span class="bar-track"><span class="bar-fill" style="width:12.4%"></span></span><span class="bar-value">2,486</span></div>
+<div class="bar-row"><span class="bar-label">إندونيسي</span><span class="bar-track"><span class="bar-fill" style="width:12.4%"></span></span><span class="bar-value">2,483</span></div>
+<div class="bar-row"><span class="bar-label">مصري</span><span class="bar-track"><span class="bar-fill" style="width:12.4%"></span></span><span class="bar-value">2,474</span></div>
+<div class="bar-row"><span class="bar-label">باكستاني</span><span class="bar-track"><span class="bar-fill" style="width:12.3%"></span></span><span class="bar-value">2,455</span></div>
+
+<h2>الفئات العمرية</h2>
+<div class="bar-row"><span class="bar-label">60+</span><span class="bar-track"><span class="bar-fill" style="width:31.7%"></span></span><span class="bar-value">6,337</span></div>
+<div class="bar-row"><span class="bar-label">31-45</span><span class="bar-track"><span class="bar-fill" style="width:23.8%"></span></span><span class="bar-value">4,762</span></div>
+<div class="bar-row"><span class="bar-label">46-60</span><span class="bar-track"><span class="bar-fill" style="width:23.6%"></span></span><span class="bar-value">4,714</span></div>
+<div class="bar-row"><span class="bar-label">18-30</span><span class="bar-track"><span class="bar-fill" style="width:20.9%"></span></span><span class="bar-value">4,187</span></div>
+
+<h2>فترات الذروة (سجلات يومية)</h2>
+<div class="spark-wrap"><div class="spark" title="2026-11-11: 637"><span style="height:90%"></span></div><div class="spark" title="2026-11-12: 695"><span style="height:98%"></span></div><div class="spark" title="2026-11-13: 689"><span style="height:97%"></span></div><div class="spark" title="2026-11-14: 705"><span style="height:99%"></span></div><div class="spark" title="2026-11-15: 640"><span style="height:90%"></span></div><div class="spark" title="2026-11-16: 660"><span style="height:93%"></span></div><div class="spark" title="2026-11-17: 671"><span style="height:94%"></span></div><div class="spark" title="2026-11-18: 653"><span style="height:92%"></span></div><div class="spark" title="2026-11-19: 653"><span style="height:92%"></span></div><div class="spark" title="2026-11-20: 696"><span style="height:98%"></span></div><div class="spark" title="2026-11-21: 676"><span style="height:95%"></span></div><div class="spark" title="2026-11-22: 649"><span style="height:91%"></span></div><div class="spark" title="2026-11-23: 646"><span style="height:91%"></span></div><div class="spark" title="2026-11-24: 687"><span style="height:97%"></span></div><div class="spark" title="2026-11-25: 661"><span style="height:93%"></span></div><div class="spark" title="2026-11-26: 685"><span style="height:96%"></span></div><div class="spark" title="2026-11-27: 655"><span style="height:92%"></span></div><div class="spark" title="2026-11-28: 711"><span style="height:100%"></span></div><div class="spark" title="2026-11-29: 640"><span style="height:90%"></span></div><div class="spark" title="2026-11-30: 683"><span style="height:96%"></span></div><div class="spark" title="2026-12-01: 661"><span style="height:93%"></span></div><div class="spark" title="2026-12-02: 650"><span style="height:91%"></span></div><div class="spark" title="2026-12-03: 659"><span style="height:93%"></span></div><div class="spark" title="2026-12-04: 686"><span style="height:96%"></span></div><div class="spark" title="2026-12-05: 633"><span style="height:89%"></span></div><div class="spark" title="2026-12-06: 672"><span style="height:95%"></span></div><div class="spark" title="2026-12-07: 647"><span style="height:91%"></span></div><div class="spark" title="2026-12-08: 670"><span style="height:94%"></span></div><div class="spark" title="2026-12-09: 657"><span style="height:92%"></span></div><div class="spark" title="2026-12-10: 673"><span style="height:95%"></span></div></div>
+
+<footer>
+  الصفحة مُولّدة آليًا بواسطة <code>docs/build_report.py</code> الذي يشغّل
+  <code>hajj_umrah_analytics.py</code> على بيانات تجريبية تولّدها المكتبة نفسها
+  (20,000 سجل) — لا توجد بيانات حقيقية للحجاج.
+  <br>Generated from the library's own analysis output; synthetic data only.
+</footer>
+</div>
+</body>
+</html>
